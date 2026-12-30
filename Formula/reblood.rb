@@ -1,24 +1,24 @@
 class Reblood < Formula
   desc "Rebuild and restart Blood applications on save"
   homepage "https://github.com/Chanzhaoyu/reblood"
-  version "0.1.3"
+  version "0.1.4"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
     depends_on macos: :sequoia
-    url "https://github.com/Chanzhaoyu/reblood/releases/download/v0.1.3/reblood-0.1.3-macos-arm64.tar.gz"
-    sha256 "fc35d67002726620e65406eccc178c72d7fb591a2b6f745f9fd1334aad3c73ef"
+    url "https://github.com/Chanzhaoyu/reblood/releases/download/v0.1.4/reblood-0.1.4-macos-arm64.tar.gz"
+    sha256 "cef2bb24380790436334124d9c398032fcdcd16d83c058f96171d064e28e3d53"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Chanzhaoyu/reblood/releases/download/v0.1.3/reblood-0.1.3-linux-arm64.tar.gz"
-      sha256 "e05a5328bc0679889e4bf7c1fc74cd0496c4c3a02690bce26c9d0da7e53c3965"
+      url "https://github.com/Chanzhaoyu/reblood/releases/download/v0.1.4/reblood-0.1.4-linux-arm64.tar.gz"
+      sha256 "5869452f325f169dcc8f7ff001df8655c6414bdd56876744517d845b5608564e"
     end
     on_intel do
-      url "https://github.com/Chanzhaoyu/reblood/releases/download/v0.1.3/reblood-0.1.3-linux-x86_64.tar.gz"
-      sha256 "713e1eb6c9e22f4b4181e6e4df5911b74bd396ea7c58a1e25c913faf5ebc24ae"
+      url "https://github.com/Chanzhaoyu/reblood/releases/download/v0.1.4/reblood-0.1.4-linux-x86_64.tar.gz"
+      sha256 "c5a818c9a0070503f01d3262c565a384d94e02f620a40b5a4a4b0171c1065cbf"
     end
   end
 
