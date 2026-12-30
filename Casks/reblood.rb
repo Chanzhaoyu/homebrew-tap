@@ -1,6 +1,6 @@
 cask "reblood" do
-  version "0.1.6"
-  sha256 "3307d5243582af667e84323ba2535c4d56d704cf0f87b16cbd21aee26b56f0b3"
+  version "0.1.7"
+  sha256 "3b13c527f3b1ced24e30d5382d094b208c2a528191ce475c3de23932fad36827"
 
   url "https://github.com/Chanzhaoyu/reblood/releases/download/v#{version}/reblood-#{version}-macos-arm64.tar.gz"
   name "ReBlood"
